@@ -1,0 +1,55 @@
+Mímir 5.0.0 — installerbart norsk atlas
+=======================================
+
+Gratis statisk PWA. Ingen Node, npm, database-server eller kompilering.
+index.html inneholder selve appen og de innebygde kartdataene. sw.js cacher
+nettopp appfilene (ikke din besøkslogg). manifest.webmanifest beskriver
+app/installasjon. Ikonene brukes av hjemskjermen.
+
+INSTALLER
+1. Pakk ut denne ZIP-filen. Ikke last opp ZIP-filen direkte.
+2. På github.com: opprett et offentlig repository med navn mimir, gjerne med
+   README. Add file > Upload files: last opp index.html, sw.js,
+   manifest.webmanifest, icon-192.png, icon-512.png og .nojekyll (valgfri).
+   LES-MEG.txt kan også lastes opp. Commit changes til main.
+3. Settings > Pages > Build and deployment > Deploy from a branch.
+   Velg main og / (root), Save. Vent på at nettstedet blir publisert.
+4. Åpne https://BRUKERNAVN.github.io/mimir/ i Chrome (Android) eller Safari
+   (iPhone). Vent til kartet åpner, og Data og backup viser «offline klar».
+5. Android: Chrome-meny > Installer app / Legg til på startskjermen > Installer.
+   iPhone: Safari > Del > Legg til på Hjem-skjerm; Åpne som nettapp hvis valget finnes.
+6. Åpne fra hjemskjermen og sjekk Data og backup. Har du logg fra den gamle
+   HTML-filen, eksporter en JSON-backup der først. Overfør den privat til
+   mobilen og importer den FRA den installerte appen. Import erstatter den
+   lokale loggen, så ikke importer over nye besøk uten å ta backup.
+7. Slå på flymodus når «offline klar» vises, lukk og åpne Mímir på nytt.
+   Det innebygde atlaset, registreringene og achievements skal virke.
+   Nettkart, kommunevåpen/bilder som hentes fra nettet og nettlenker kan kreve nett.
+
+OPPDATERING
+Behold repository, nettadresse og nettleserprofil. Ved ny versjon erstatt
+index.html, sw.js og øvrige endrede filer i samme repo. sw.js har en egen
+release-identifikator som må endres ved hver ny utgave. Når ny versjon er
+klar, finner du Oppdater Mímir under Data og backup; eventuelt lukk alle
+Mímir-vinduer og åpne appen på nytt. Besøksloggen ligger separat i IndexedDB
+på samme origin og beholdes under normale oppdateringer. Ikke avinstaller
+eller slett nettsteddata. Ta backup jevnlig — nettlesere kan slette lokale
+data ved plassmangel eller hvis du fjerner dem manuelt.
+
+VIKTIG: Loggen synkroniseres ikke mellom telefon og PC, og opplastingen til
+GitHub skal aldri inneholde JSON-backupen din, notater, GPX-spor eller andre
+personlige data. Offentlig GitHub-repo inneholder bare appens kode og offentlige
+kartdata. Backupen er privat. Bruk den installerte appen til videre logging.
+
+DATAGRUNNLAG
+Kartverket N250, SSB, Natural Earth, Språkrådet (språkvedtak 13.02.2026),
+SNL og spesifikke historiske kilder. Se kilde under hvert mål.
+Navneplasseringer i N250 er generaliserte, ikke eksakte POI-koordinater.
+Kuraterte mål har omtrentlige kartfestinger og kan trenge lokal kontroll.
+Achievments teller geografisk: et delområde med kvalifiserende kategori
+gir automatisk uttelling for tilhørende mål, også flere mål i samme område.
+Dette bekrefter ikke fysisk bestigning, observasjon, kirkebesøk, gangdistanse
+eller at en bestemt vei er kjørt. Brede N-utvalg har ofte ett representativt
+objekt per delområde. Alle tidligere kategorier, besøksnotater og backup-format
+beholdes. Tidligere manuelle bekreftelser lagres fortsatt som legacy-data,
+men påvirker ikke automatisk fremdrift.
