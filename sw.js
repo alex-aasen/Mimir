@@ -1,5 +1,5 @@
 /* Mímir PWA — local app shell only. No personal data is uploaded or cached here. */
-const RELEASE = '5.0.0-899eccf2b12aeec6';
+const RELEASE = '5.1.0-1736b2db63c1b7c2';
 const PREFIX = 'mimir-pwa:' + self.registration.scope + ':';
 const CACHE = PREFIX + RELEASE;
 const scope = new URL(self.registration.scope);

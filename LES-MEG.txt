@@ -1,4 +1,4 @@
-Mímir 5.0.0 — installerbart norsk atlas
+Mímir 5.1.0 — installerbart norsk atlas
 =======================================
 
 Gratis statisk PWA. Ingen Node, npm, database-server eller kompilering.
@@ -27,6 +27,10 @@ INSTALLER
    Nettkart, kommunevåpen/bilder som hentes fra nettet og nettlenker kan kreve nett.
 
 OPPDATERING
+5.1: Menystørrelse via Kart & tema, egen Aa-slider på delområdepanelet,
+Zen-modus og feiring av nye fullførte achievements. Dato/notat åpnes ved
+et ekstra trykk. Oppgrader fra 5.0 ved å erstatte index.html og sw.js.
+
 Behold repository, nettadresse og nettleserprofil. Ved ny versjon erstatt
 index.html, sw.js og øvrige endrede filer i samme repo. sw.js har en egen
 release-identifikator som må endres ved hver ny utgave. Når ny versjon er
