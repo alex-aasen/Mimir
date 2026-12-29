@@ -1,11 +1,11 @@
 /* Mímir PWA — local app shell only. No personal data is uploaded or cached here. */
-const RELEASE = '5.1.0-1736b2db63c1b7c2';
+const RELEASE = '5.2.0-7b5cb90671f84f96';
 const PREFIX = 'mimir-pwa:' + self.registration.scope + ':';
 const CACHE = PREFIX + RELEASE;
 const scope = new URL(self.registration.scope);
 const url = file => new URL(file, scope).href;
 const INDEX = url('index.html');
-const SHELL = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'].map(url);
+const SHELL = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'grunnkretser.json'].map(url);
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);

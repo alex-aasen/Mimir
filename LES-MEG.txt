@@ -1,3 +1,17 @@
+MÍMIR 5.2 — OPPDATERING
+Før oppdatering: Data og backup > Eksporter backup. Behold filen på telefonen.
+Last opp alle filer fra denne ZIP-en i den SAMME GitHub Pages-mappen/repoet (Mimir).
+NY FIL: grunnkretser.json (nødvendig for deling). index.html og sw.js må erstattes.
+Ikke slett appen, ikke tøm nettleserdata, ikke bytt nettadresse. Maskinens lokale IndexedDB beholdes.
+Lukk appen/alle faner og start igjen med nett. Bruk ev. oppdateringsknappen i Data og backup.
+Del området: trykk på delområde > Del området. Velg Auto, To punkter eller Manuelt.
+Du kan velge navn, kategorioverføring og senere slå sammen. Originalområdet lagres i bakgrunnen.
+Eldre backupformat 1–4 støttes; nytt format 5 inneholder egendefinerte delinger.
+Kilder: Kartverket / Geonorge grunnkretser 17.12.2026, SSB 04362, Norsk stadnamnleksikon,
+Språkrådet. Etymologiske forslag er ikke nødvendigvis historisk belagt.
+Geometri: polygon-clipping (MIT), se LICENSE-polygon-clipping.txt.
+
+--- Tidligere bruksanvisning ---
 Mímir 5.1.0 — installerbart norsk atlas
 =======================================
 
